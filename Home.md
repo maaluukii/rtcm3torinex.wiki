@@ -1,0 +1,2 @@
+-- problem:  RTCM3error() doesnt exisist!
+-- no example data
